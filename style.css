@@ -96,6 +96,14 @@ ul{margin:0;padding:0;list-style:none}
 .burger{display:grid;gap:5px;width:18px}
 .burger i{display:block;height:1px;background:currentColor;transition:transform .45s var(--ease-out)}
 .burger i:last-child{width:12px;justify-self:end}
+/* Language switch (header, menu, footer): three codes, the current one with the gold line. */
+.lang{display:flex;align-items:center}
+.lang a{position:relative;display:grid;place-items:center;min-width:36px;min-height:44px;padding-left:.16em;font-size:12px;letter-spacing:.16em;color:var(--muted);transition:color .3s var(--ease-out)}
+.lang a::after{content:'';position:absolute;left:10px;right:10px;bottom:11px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease-out)}
+.lang a[aria-current]{color:var(--paper)}
+.lang a[aria-current]::after{transform:scaleX(1);transform-origin:left}
+.desktop-nav .lang{margin:0 -10px}
+.header:not(.is-solid) .lang a{text-shadow:0 0 12px #000,0 1px 2px #000}
 
 /* ============ Hero ============ */
 /* The photo (2.65:1): Anatoly on the right, dark bokeh on the left where the text sits.
@@ -190,6 +198,8 @@ dialog.is-closing::backdrop{opacity:0}
 .menu-dialog nav a[aria-current]{color:var(--gold)}
 .menu-dialog .cta .btn{flex:1}
 .menu-dialog .cta-note{margin-top:var(--s3)}
+.menu-dialog .lang{margin:var(--s4) 0 0 -10px}
+.menu-dialog .lang a{min-width:44px;font-size:var(--fs-small)}
 
 /* Detail view: the photo takes the screen; one compact bar below carries the text. */
 .viewer{width:100%;height:100dvh;max-width:none;max-height:none;margin:0;background:#070806}
@@ -236,10 +246,17 @@ dialog.is-closing::backdrop{opacity:0}
   .thumb:hover img{opacity:1;transform:scale(1.04)}
   .questions summary:hover,.questions summary:hover .plus{color:var(--paper)}
   .menu-dialog nav a:hover{color:var(--gold)}
+  .lang a:hover{color:var(--paper)}
+  .lang a:hover::after{transform:scaleX(1);transform-origin:left}
 }
 
 /* ============ Responsive ============ */
 @media(max-width:900px){
+  /* Tablets: the section links move into the menu (German labels would not fit next to the
+     languages); the header keeps the language switch and the main action. */
+  .desktop-nav{margin-left:auto}
+  .desktop-nav>a:not(.btn){display:none}
+  .menu-button{display:flex}
   .hero-copy{max-width:560px}
   /* minmax(0,…) / min-width:0: the thumbnail row scrolls inside the column instead of
      stretching the page wider than the screen. */

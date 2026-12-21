@@ -56,3 +56,55 @@ content:
         label: Кадр превью
         type: string
         description: Необязательно. Что видно в маленьком превью — «50% 30%» выше центра, «50% 70%» ниже, «30% 50%» левее. Пусто — центр.
+      # Captions for the English and German pages (scripts/build_i18n.py). Declared here because
+      # saving drops every key of the file these fields don't describe.
+      - name: en
+        label: По-английски
+        type: object
+        description: Необязательно. Подписи для английской страницы сайта. Что не заполнено, там покажется по-словацки.
+        fields:
+          - name: title
+            label: Название
+            type: string
+            options:
+              maxlength: 80
+          - name: category
+            label: Стиль · место
+            type: string
+            options:
+              maxlength: 80
+          - name: description
+            label: Описание
+            type: text
+            options:
+              maxlength: 300
+          - name: alt
+            label: Что на фото
+            type: string
+            options:
+              maxlength: 160
+      - name: de
+        label: По-немецки
+        type: object
+        description: Необязательно. Подписи для немецкой страницы сайта. Что не заполнено, там покажется по-словацки.
+        fields:
+          - name: title
+            label: Название
+            type: string
+            options:
+              maxlength: 80
+          - name: category
+            label: Стиль · место
+            type: string
+            options:
+              maxlength: 80
+          - name: description
+            label: Описание
+            type: text
+            options:
+              maxlength: 300
+          - name: alt
+            label: Что на фото
+            type: string
+            options:
+              maxlength: 160

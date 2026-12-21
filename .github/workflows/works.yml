@@ -1,14 +1,17 @@
 # Rebuilds the portfolio after every change to the works list or the photos (a save in Pages CMS,
-# see .pages.yml) and commits the result, which GitHub Pages then publishes.
+# see .pages.yml), then the English and German pages (en/, de/) from index.html, and commits the
+# result, which GitHub Pages then publishes. Its own commits do not start it again.
 name: Portfolio
 
 on:
   push:
     branches: [main]
     paths:
-      - data/works.json
+      - index.html
+      - data/**
       - assets/works/**
       - scripts/build_works.py
+      - scripts/build_i18n.py
       - .github/workflows/works.yml
   workflow_dispatch:
 
@@ -40,9 +43,10 @@ jobs:
             git reset --quiet --hard origin/main
             git clean -fdq
             python scripts/build_works.py
-            git add --all index.html data/works.json assets/works
-            if git diff --cached --quiet; then echo 'The portfolio is up to date.'; exit 0; fi
-            git commit --quiet -m 'Portfolio: rebuild from data/works.json'
+            python scripts/build_i18n.py
+            git add --all index.html data/works.json assets/works en de
+            if git diff --cached --quiet; then echo 'The portfolio and the translated pages are up to date.'; exit 0; fi
+            git commit --quiet -m 'Portfolio: rebuild from data/works.json, EN/DE pages from index.html'
             if git push --quiet origin HEAD:main; then exit 0; fi
           done
           exit 1

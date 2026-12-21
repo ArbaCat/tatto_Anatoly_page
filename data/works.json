@@ -5,7 +5,19 @@
     "category": "Farba · predlaktie",
     "description": "Portrét v sýtej modrej a teplých zlatých tónoch.",
     "alt": "Farebný portrét s modrým závojom a zlatou svätožiarou na predlaktí",
-    "crop": "50% 38%"
+    "crop": "50% 38%",
+    "en": {
+      "title": "Madonna",
+      "category": "Colour · forearm",
+      "description": "A portrait in deep blue and warm golden tones.",
+      "alt": "Colour portrait with a blue veil and a golden halo on the forearm"
+    },
+    "de": {
+      "title": "Madonna",
+      "category": "Farbe · Unterarm",
+      "description": "Ein Porträt in sattem Blau und warmen Goldtönen.",
+      "alt": "Farbiges Porträt mit blauem Schleier und goldenem Heiligenschein am Unterarm"
+    }
   },
   {
     "photo": "assets/works/black-grey.jpg",
@@ -13,7 +25,19 @@
     "category": "Čierno-biele tetovanie · rameno",
     "description": "Výraz, svetlo a hĺbka bez farby. Fotografia zachytáva prácu z viacerých uhlov.",
     "alt": "Čierno-sivá bojovníčka so zvieracou hlavou; tri pohľady na tetovanie",
-    "crop": "50% 50%"
+    "crop": "50% 50%",
+    "en": {
+      "title": "Valkyrie",
+      "category": "Black and grey · upper arm",
+      "description": "Expression, light and depth without colour. The photo shows the piece from several angles.",
+      "alt": "Black and grey warrior woman with an animal head; three views of the tattoo"
+    },
+    "de": {
+      "title": "Walküre",
+      "category": "Black & Grey · Oberarm",
+      "description": "Ausdruck, Licht und Tiefe ohne Farbe. Das Foto zeigt die Arbeit aus mehreren Blickwinkeln.",
+      "alt": "Kriegerin mit Tierkopf in Black & Grey; drei Ansichten des Tattoos"
+    }
   },
   {
     "photo": "assets/works/anjel.jpg",
@@ -21,7 +45,19 @@
     "category": "Čierno-biele tetovanie · rameno",
     "description": "Čiernobiely portrét anjela s výrazným tieňovaním a kontrastmi, vytetovaný na ramene.",
     "alt": "Čiernobiela postava anjela na ramene",
-    "crop": "50% 50%"
+    "crop": "50% 50%",
+    "en": {
+      "title": "Angel",
+      "category": "Black and grey · upper arm",
+      "description": "A black and white angel portrait with strong shading and contrast, tattooed on the upper arm.",
+      "alt": "Black and white angel figure on the upper arm"
+    },
+    "de": {
+      "title": "Engel",
+      "category": "Black & Grey · Oberarm",
+      "description": "Ein schwarz-weißes Engelsporträt mit kräftiger Schattierung und starken Kontrasten, auf den Oberarm tätowiert.",
+      "alt": "Schwarz-weiße Engelsfigur auf dem Oberarm"
+    }
   },
   {
     "photo": "assets/works/portret-al-caponeho-2.jpg",
@@ -29,7 +65,19 @@
     "category": "Čiernobiely realizmus · rameno",
     "description": "Portrét Al Caponeho v klobúku a s cigárou, doplnený o mestskú scenériu a dobové auto. Tetovanie je úplne zahojene.",
     "alt": "Portrét Al Caponeho s dobovou mestskou scenériou na stehne",
-    "crop": "50% 45%"
+    "crop": "50% 45%",
+    "en": {
+      "title": "Al Capone portrait",
+      "category": "Black and grey realism · upper arm",
+      "description": "Al Capone in a hat with a cigar, set against a city scene and a period car. The tattoo is fully healed.",
+      "alt": "Al Capone portrait with a period city scene on the thigh"
+    },
+    "de": {
+      "title": "Al-Capone-Porträt",
+      "category": "Black & Grey Realism · Oberarm",
+      "description": "Al Capone mit Hut und Zigarre, ergänzt durch eine Stadtkulisse und ein Oldtimer-Auto. Das Tattoo ist vollständig verheilt.",
+      "alt": "Al-Capone-Porträt mit historischer Stadtkulisse auf dem Oberschenkel"
+    }
   },
   {
     "photo": "assets/works/vikingsky-rukav.jpg",
@@ -37,7 +85,19 @@
     "category": "Black & Grey Realism · Rukávy",
     "description": "Vikingská tematika, severská mytológia a výrazné portréty v kontrastnom black & grey prevedení. Kompozícia spája jednotlivé motívy do ucelených rukávov s dôrazom na detail, dynamiku a hĺbku.",
     "alt": "Vikingské motívy, severské symboly, portréty, black and grey tetovanie, tetovacie rukávy.",
-    "crop": "50% 30%"
+    "crop": "50% 30%",
+    "en": {
+      "title": "Viking sleeve",
+      "category": "Black & Grey Realism · Sleeves",
+      "description": "Viking themes, Norse mythology and striking portraits in high-contrast black & grey. The composition ties the individual motifs into complete sleeves, with a focus on detail, movement and depth.",
+      "alt": "Viking motifs, Norse symbols, portraits, black and grey tattoo, tattoo sleeves."
+    },
+    "de": {
+      "title": "Wikinger-Sleeve",
+      "category": "Black & Grey Realism · Sleeves",
+      "description": "Wikingermotive, nordische Mythologie und ausdrucksstarke Porträts in kontrastreichem Black & Grey. Die Komposition verbindet die einzelnen Motive zu geschlossenen Sleeves mit Fokus auf Details, Dynamik und Tiefe.",
+      "alt": "Wikingermotive, nordische Symbole, Porträts, Black-and-Grey-Tattoo, Tattoo-Sleeves."
+    }
   },
   {
     "photo": "assets/works/orol-symbol-slobody.jpg",
@@ -45,7 +105,19 @@
     "category": "Štýl – miesto: Black & Grey Realism · Predlaktie",
     "description": "Symbol slobody, sily a odvahy. Výrazný orol s rozprestretými krídlami, dynamickým pohybom a kontrastným tieňovaním. Kompozícia doplnená o ornamentálne prvky a detaily v black & grey prevedení.",
     "alt": "Orol, indiánska čelenka, ornamenty, black and grey tetovanie, predlaktie.",
-    "crop": "50% 30%"
+    "crop": "50% 30%",
+    "en": {
+      "title": "Eagle · Symbol of freedom",
+      "category": "Black & Grey Realism · Forearm",
+      "description": "A symbol of freedom, strength and courage. A bold eagle with outstretched wings, dynamic movement and high-contrast shading, completed with ornamental elements and details in black & grey.",
+      "alt": "Eagle, Native American headdress, ornaments, black and grey tattoo, forearm."
+    },
+    "de": {
+      "title": "Adler · Symbol der Freiheit",
+      "category": "Black & Grey Realism · Unterarm",
+      "description": "Ein Symbol für Freiheit, Kraft und Mut. Ein ausdrucksstarker Adler mit ausgebreiteten Flügeln, dynamischer Bewegung und kontrastreicher Schattierung, ergänzt durch ornamentale Elemente und Details in Black & Grey.",
+      "alt": "Adler, indianischer Federschmuck, Ornamente, Black-and-Grey-Tattoo, Unterarm."
+    }
   },
   {
     "photo": "assets/works/vikingsky-bojovnik.jpg",
@@ -53,7 +125,19 @@
     "category": "Black & Grey Realism · Predlaktie",
     "description": "Portrét vikingského bojovníka s výrazným pohľadom, detailnou helmou a severskými symbolmi. Kompozícia spája realistické tieňovanie s ornamentálnymi prvkami a mytologickou atmosférou.",
     "alt": "Viking, severská mytológia, bojovník, runové symboly, black and grey tetovanie, predlaktie\\.",
-    "crop": "50% 30%"
+    "crop": "50% 30%",
+    "en": {
+      "title": "Viking warrior",
+      "category": "Black & Grey Realism · Forearm",
+      "description": "A Viking warrior with an intense gaze, a detailed helmet and Norse symbols. The composition combines realistic shading with ornamental elements and a mythological atmosphere.",
+      "alt": "Viking, Norse mythology, warrior, rune symbols, black and grey tattoo, forearm."
+    },
+    "de": {
+      "title": "Wikingerkrieger",
+      "category": "Black & Grey Realism · Unterarm",
+      "description": "Porträt eines Wikingerkriegers mit eindringlichem Blick, detailreichem Helm und nordischen Symbolen. Die Komposition verbindet realistische Schattierung mit ornamentalen Elementen und mythologischer Atmosphäre.",
+      "alt": "Wikinger, nordische Mythologie, Krieger, Runensymbole, Black-and-Grey-Tattoo, Unterarm."
+    }
   },
   {
     "photo": "assets/works/karta.jpg",
@@ -61,7 +145,19 @@
     "category": "Black & Grey · Predlaktie",
     "description": "Pokerová karta s výrazným realistickým portrétom a symbolmi hracích kariet. Kontrastné tieňovanie, geometrické tvary a temná atmosféra dodávajú tetovaniu osobitý charakter.",
     "alt": "Pokerová karta, piky, hracie karty, realistický portrét, black and grey tetovanie, predlaktie.",
-    "crop": "50% 30%"
+    "crop": "50% 30%",
+    "en": {
+      "title": "The card",
+      "category": "Black & Grey · Forearm",
+      "description": "A poker card with a striking realistic portrait and playing card symbols. High-contrast shading, geometric shapes and a dark atmosphere give the tattoo a character of its own.",
+      "alt": "Poker card, spades, playing cards, realistic portrait, black and grey tattoo, forearm."
+    },
+    "de": {
+      "title": "Die Karte",
+      "category": "Black & Grey · Unterarm",
+      "description": "Eine Pokerkarte mit ausdrucksstarkem realistischem Porträt und Spielkartensymbolen. Kontrastreiche Schattierung, geometrische Formen und eine düstere Atmosphäre geben dem Tattoo einen eigenen Charakter.",
+      "alt": "Pokerkarte, Pik, Spielkarten, realistisches Porträt, Black-and-Grey-Tattoo, Unterarm."
+    }
   },
   {
     "photo": "assets/works/farebny-saso.jpg",
@@ -69,6 +165,18 @@
     "category": "Color Realism · stehno ",
     "description": "Výrazný portrét šaša v kontrastnom farebnom prevedení. Kombinácia sýtych modrých, červených a žltých tónov, geometrických prvkov a kvetinových detailov vytvára dynamickú kompozíciu s umeleckým charakterom.",
     "alt": "Šašo, klaun, farebný portrét, červená ruža, geometrické prvky, color realism, tetovanie na predkolení.",
-    "crop": "50% 30%"
+    "crop": "50% 30%",
+    "en": {
+      "title": "Colourful jester",
+      "category": "Color Realism · thigh",
+      "description": "A bold jester portrait in high-contrast colour. Rich blues, reds and yellows, geometric elements and floral details come together in a dynamic, painterly composition.",
+      "alt": "Jester, clown, colour portrait, red rose, geometric elements, color realism, tattoo on the shin."
+    },
+    "de": {
+      "title": "Bunter Narr",
+      "category": "Color Realism · Oberschenkel",
+      "description": "Ein ausdrucksstarkes Narrenporträt in kontrastreichen Farben. Sattes Blau, Rot und Gelb, geometrische Elemente und florale Details ergeben eine dynamische Komposition mit künstlerischem Charakter.",
+      "alt": "Narr, Clown, farbiges Porträt, rote Rose, geometrische Elemente, Color Realism, Tattoo am Schienbein."
+    }
   }
 ]

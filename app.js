@@ -26,6 +26,8 @@ reducedMotion.addEventListener('change', () => {
   if(reducedMotion.matches) for(const animation of [...runningMotion]) animation.finish();
 });
 const plainKey = event => !(event.altKey || event.metaKey || event.ctrlKey || event.shiftKey);
+// Texts only scripts show. They live in the page (#ui-text), so the English and German copies carry their own.
+const ui = JSON.parse($('#ui-text').textContent);
 /* ---------- Works: the thumbnail list in index.html is the single source ---------- */
 const thumbs = $$('#work-list .thumb');
 const works = thumbs.map(link => {
@@ -49,7 +51,7 @@ function setSource(image, work){
 // message carries a link to the work's photo (only on http(s): the standalone build has data: URIs there).
 const whatsappBase = $('#viewer-cta').getAttribute('href').split('?')[0];
 const photoLink = work => { const url = new URL(work.full, location.href); return /^https?:$/.test(url.protocol) ? `\n\n${url.href}` : ''; };
-const similarMessage = work => `${whatsappBase}?text=${encodeURIComponent(`Ahoj, Anatoly! Páči sa mi táto práca. Môžeme sa porozprávať o podobnom tetovaní?${photoLink(work)}`)}`;
+const similarMessage = work => `${whatsappBase}?text=${encodeURIComponent(`${ui.similar}${photoLink(work)}`)}`;
 
 /* Switching. Every variant (photo, caption, counter) exists up front in the same place;
    switching moves .is-active and CSS transitions do the rest. Fast clicks turn a running
@@ -191,7 +193,7 @@ function showFeatured(index, direction = 0){
   activate(captionItems, featuredIndex, direction, {container:workCaption});
   activate(counterItems, featuredIndex, direction, {enter:6, container:workCounter});
   for(const [i, thumb] of thumbs.entries()){ if(i === featuredIndex) thumb.setAttribute('aria-current', 'true'); else thumb.removeAttribute('aria-current'); }
-  stageButton.setAttribute('aria-label', `Zobraziť detail: ${work.title}`);
+  stageButton.setAttribute('aria-label', `${ui.detail}: ${work.title}`);
   if(direction) $('#work-status').textContent = `${counter(featuredIndex)} — ${work.title}`;
 }
 $('#previous-work').addEventListener('click', () => showFeatured(featuredIndex - 1, -1));
@@ -237,7 +239,7 @@ const zoom = (() => {
     viewImage.style.transform = zoomed ? `translate(${tx}px, ${ty}px) scale(${s})` : '';
     stage.classList.toggle('is-zoomed', zoomed);
     zoomButton.setAttribute('aria-pressed', String(zoomed));
-    zoomButton.setAttribute('aria-label', zoomed ? 'Oddialiť' : 'Priblížiť');
+    zoomButton.setAttribute('aria-label', zoomed ? ui.zoomOut : ui.zoomIn);
   }
   // Up to 1.5× the photo's own resolution, never less than 2.5× and never more than 5×.
   const maxScale = () => Math.min(5, Math.max(2.5, (viewImage.naturalWidth || 1) / (drawn().dw || 1) * 1.5));
@@ -488,6 +490,10 @@ document.addEventListener('click', event => {
   const options = {focus:event.detail === 0};
   if(menu.contains(link)){ menu._opener = null; closeDialog(menu).then(() => goTo(hash, options)); }
   else goTo(hash, options);
+});
+// Language switch: the other language opens at the section being read.
+for(const link of $$('.lang a')) link.addEventListener('click', () => {
+  link.href = link.getAttribute('href').split('#')[0] + (activeHash || '');
 });
 /* ---------- Visibility-driven bits ---------- */
 if('IntersectionObserver' in window){
